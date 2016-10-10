@@ -1,9 +1,13 @@
 Here is a list where the firmware / C ++ library was tested.  
 Please help us to test on other platforms !
 
+
+
 ### Microcontrollers
-**Implementation**: https://github.com/OpenDevice/opendevice-hardware-libraries  
+_The boards developed based on Arduino, will likely be compatible with OpenDevice_  
+**Lib**: https://github.com/OpenDevice/opendevice-lib-arduino
 * Arduino: UNO, Leonardo, NANO
+* ESP8266
 * Energia: Stellaris Launchpad
 
 ### Mini-PCs

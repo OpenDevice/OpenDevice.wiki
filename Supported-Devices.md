@@ -8,7 +8,7 @@ _The boards developed based on Arduino, will likely be compatible with OpenDevic
 **Lib**: https://github.com/OpenDevice/opendevice-lib-arduino
 * Arduino: UNO, Leonardo, NANO, Yun
 * ESP8266
-* Energia: Stellaris Launchpad
+* Energia: Stellaris Launchpad (Not working... :-1: )
 
 ### Mini-PCs
 * RaspberryPI

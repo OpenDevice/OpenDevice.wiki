@@ -13,3 +13,6 @@ _The boards developed based on Arduino, will likely be compatible with OpenDevic
 ### Mini-PCs
 * RaspberryPI
 * BeagleBone Black
+
+### Others
+* [Amazon Echo](https://ricardojlrufino.wordpress.com/2017/10/11/alexa-esp8266-opendevice/)

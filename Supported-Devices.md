@@ -6,7 +6,7 @@ Please help us to test on other platforms !
 ### Microcontrollers
 _The boards developed based on Arduino, will likely be compatible with OpenDevice_  
 **Lib**: https://github.com/OpenDevice/opendevice-lib-arduino
-* Arduino: UNO, Leonardo, NANO, Yun
+* Arduino Family: UNO, Leonardo, NANO, Yun
 * ESP8266
 * Energia: Stellaris Launchpad (Not working... :-1: )
 
